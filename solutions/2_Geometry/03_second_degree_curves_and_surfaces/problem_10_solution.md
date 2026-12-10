@@ -146,7 +146,7 @@ $$
 \frac{x^2}{c}-\frac{y^2}{c}=1
 $$
 
-This is a hyperbola whose two branches open in the positive and negative $x$ directions.
+This is a hyperbola whose two separate branches open in the positive and negative $x$ directions, with vertices $(-\sqrt c,0)$ and $(\sqrt c,0)$ in the horizontal plane.
 
 **If $c<0$:** Let $k=-c$, so $k>0$. Then
 
@@ -160,7 +160,7 @@ $$
 \frac{y^2}{k}-\frac{x^2}{k}=1
 $$
 
-This is a hyperbola whose two branches open in the positive and negative $y$ directions.
+This is a hyperbola whose two separate branches open in the positive and negative $y$ directions, with vertices $(0,-\sqrt k)$ and $(0,\sqrt k)$, where $k=-c>0$.
 
 **If $c=0$:**
 
@@ -180,7 +180,7 @@ $$
 y=x,\qquad y=-x
 $$
 
-**Qualitative sketch:**
+**Qualitative sketch of the vertical sections:**
 
 ~~~text
          z = x² - y²       (saddle)
@@ -196,34 +196,86 @@ $$
 
        The two perpendicular vertical sections
        curve in opposite directions.
-
-       Horizontal views (in the xy-plane):
-
-       z=c>0: branches open along x
-                \    /      \    /
-                 \  /        \  /
-           --------O------------→ x
-                 /  \        /  \
-
-       z=0: two intersecting lines
-                  \  |  /
-                   \ | /
-             -------O-------→ x
-                   / | \
-                  /  |  \
-
-       z=c<0: branches open along y
-                     y ↑
-                 \       /
-                  \     /
-                   \   /
-               -----O-----→ x
-                   /   \
-                  /     \
-                 /       \
 ~~~
 
-The sketches are qualitative rather than to scale. The opposite curvatures in the two vertical directions show the saddle shape; the horizontal sections show the two orientations of hyperbola and the crossing lines at $z=0$.
+**Horizontal sections in the xy-plane:**
+
+For $c>0$, the hyperbola $x^2-y^2=c$ has two **separate, curved branches** opening left and right. Their vertices are $(-\sqrt c,0)$ and $(\sqrt c,0)$.
+
+Here is the section at $c=1$, where the vertices are $(-1,0)$ and $(1,0)$:
+
+~~~text
+                y ↑
+●               │               ●
+ ●              │              ● 
+   ●            │            ●   
+     ●          │          ●     
+       ●        │        ●       
+         ●      │      ●         
+          ●     │     ●          
+            ●   │   ●            
+────────────V───O───V────────────  x →
+            ●   │   ●            
+          ●     │     ●          
+         ●      │      ●         
+       ●        │        ●       
+     ●          │          ●     
+   ●            │            ●   
+ ●              │              ● 
+●               │               ●
+~~~
+
+For $c<0$, the hyperbola opens **up and down** instead. Its vertices are $(0,-\sqrt{-c})$ and $(0,\sqrt{-c})$.
+
+Here is the section at $c=-1$, where the vertices are $(0,-1)$ and $(0,1)$:
+
+~~~text
+                y ↑
+●●              │              ●●
+  ●●            │            ●●  
+    ●●          │          ●●    
+      ●●        │        ●●      
+        ●●●     │     ●●●        
+           ●●   │   ●●           
+             ●●●V●●●             
+                │                
+────────────────O────────────────  x →
+                │                
+              ●●V●●              
+           ●●●  │  ●●●           
+        ●●●     │     ●●●        
+      ●●        │        ●●      
+    ●●          │          ●●    
+  ●●            │            ●●  
+●●              │              ●●
+~~~
+
+Only when $c=0$ does the horizontal section consist of two crossing straight lines, $y=x$ and $y=-x$:
+
+~~~text
+                y ↑
+×               │               ×
+  ×             │             ×  
+    ×           │           ×    
+      ×         │         ×      
+        ×       │       ×        
+          ×     │     ×          
+            ×   │   ×            
+              × │ ×              
+────────────────O────────────────  x →
+              × │ ×              
+            ×   │   ×            
+          ×     │     ×          
+        ×       │       ×        
+      ×         │         ×      
+    ×           │           ×    
+  ×             │             ×  
+×               │               ×
+~~~
+
+In the horizontal sketches, ● marks the curves, V marks a hyperbola vertex, × marks either of the crossing lines, and O marks the origin. They are approximate coordinate plots, not precise-scale drawings.
+
+The bowl and saddle have different shapes. For the saddle, the two vertical parabolas bend in opposite directions, and its horizontal sections switch between left-right hyperbolas, crossing lines at zero, and up-down hyperbolas. Unlike the cases $c=1$ and $c=-1$, the lines at $c=0$ really do intersect.
 
 ### 3. Comparison
 
