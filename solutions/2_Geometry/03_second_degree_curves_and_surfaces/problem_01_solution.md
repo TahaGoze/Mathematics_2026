@@ -172,7 +172,7 @@ y^2=8\cdot2=16
 $$
 
 $$
-y=4\quad \text{or}\quad y=-4
+y=\pm4
 $$
 
 Thus, the parabola contains $(2,4)$ and $(2,-4)$.
